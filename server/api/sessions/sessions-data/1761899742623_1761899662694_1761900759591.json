@@ -1,0 +1,64 @@
+{
+  "school": 1761899662694,
+  "class_": 1761899742623,
+  "start_time": 1761900759591,
+  "entries": {
+    "Christian Religious Education": {
+      "name": "Christian Religious Education",
+      "views": 4,
+      "rating": 3,
+      "session_total_time": 7490124,
+      "start_time": 1761900774851
+    },
+    "Kiswahili": {
+      "name": "Kiswahili",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 181481,
+      "start_time": 1761901962710
+    },
+    "Science & Technology": {
+      "name": "Science & Technology",
+      "views": 4,
+      "rating": 3,
+      "session_total_time": 3517035,
+      "start_time": 1761902153363
+    },
+    "KPSEA Pastpapers": {
+      "name": "KPSEA Pastpapers",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 8492,
+      "start_time": 1761902474937
+    },
+    "Agriculture": {
+      "name": "Agriculture",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 3944,
+      "start_time": 1761902499814
+    },
+    "Social Studies": {
+      "name": "Social Studies",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 234746,
+      "start_time": 1761902517023
+    },
+    "English": {
+      "name": "English",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 492280,
+      "start_time": 1761902771979
+    },
+    "Music": {
+      "name": "Music",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 3193,
+      "start_time": 1761903723279
+    }
+  },
+  "end_time": 1761904070778
+}

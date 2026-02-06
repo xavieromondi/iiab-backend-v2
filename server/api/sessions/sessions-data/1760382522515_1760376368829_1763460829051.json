@@ -1,0 +1,15 @@
+{
+  "school": 1760376368829,
+  "class_": 1760382522515,
+  "start_time": 1763460829051,
+  "entries": {
+    "test": {
+      "name": "test",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 0,
+      "start_time": 1763461121363
+    }
+  },
+  "end_time": 1763461121363
+}

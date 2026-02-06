@@ -1,0 +1,22 @@
+{
+  "school": 1760376368829,
+  "class_": 1760382522515,
+  "start_time": 1769157459304,
+  "entries": {
+    "PP 1": {
+      "name": "PP 1",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 7937,
+      "start_time": 1769157490115
+    },
+    "African Storybooks": {
+      "name": "African Storybooks",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 0,
+      "start_time": 1769158499053
+    }
+  },
+  "end_time": 1769158499053
+}

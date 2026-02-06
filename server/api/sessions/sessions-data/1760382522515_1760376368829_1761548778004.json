@@ -1,0 +1,29 @@
+{
+  "school": 1760376368829,
+  "class_": 1760382522515,
+  "start_time": 1761548778004,
+  "entries": {
+    "Mathematics": {
+      "name": "Mathematics",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 69433,
+      "start_time": 1761548810887
+    },
+    "English": {
+      "name": "English",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 7789,
+      "start_time": 1761548830096
+    },
+    "Integrated Science": {
+      "name": "Integrated Science",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 46090,
+      "start_time": 1761548948346
+    }
+  },
+  "end_time": 1761556565423
+}

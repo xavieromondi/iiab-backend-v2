@@ -1,0 +1,36 @@
+{
+  "school": 1761899895168,
+  "class_": 1761899928429,
+  "start_time": 1761901340972,
+  "entries": {
+    "Christian Religious Education": {
+      "name": "Christian Religious Education",
+      "views": 4,
+      "rating": 3,
+      "session_total_time": 1899525,
+      "start_time": 1761901343642
+    },
+    "Home Science": {
+      "name": "Home Science",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 2927,
+      "start_time": 1761902294946
+    },
+    "Science & Technology": {
+      "name": "Science & Technology",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 309635,
+      "start_time": 1761902330357
+    },
+    "English": {
+      "name": "English",
+      "views": 4,
+      "rating": 3,
+      "session_total_time": 427888,
+      "start_time": 1761902797412
+    }
+  },
+  "end_time": 1761903211545
+}

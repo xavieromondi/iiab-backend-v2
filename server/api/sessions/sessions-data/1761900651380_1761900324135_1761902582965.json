@@ -1,0 +1,29 @@
+{
+  "school": 1761900324135,
+  "class_": 1761900651380,
+  "start_time": 1761902582965,
+  "entries": {
+    "Science & Technology": {
+      "name": "Science & Technology",
+      "views": 4,
+      "rating": 3,
+      "session_total_time": 281988,
+      "start_time": 1761902619566
+    },
+    "Christian Religious Education": {
+      "name": "Christian Religious Education",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 63420,
+      "start_time": 1761902726735
+    },
+    "Environmental": {
+      "name": "Environmental",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 0,
+      "start_time": 1761903208514
+    }
+  },
+  "end_time": 1761903208514
+}

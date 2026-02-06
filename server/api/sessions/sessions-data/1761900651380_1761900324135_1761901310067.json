@@ -1,0 +1,50 @@
+{
+  "school": 1761900324135,
+  "class_": 1761900651380,
+  "start_time": 1761901310067,
+  "entries": {
+    "Christian Religious Education": {
+      "name": "Christian Religious Education",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 226417,
+      "start_time": 1761901330991
+    },
+    "Mathematics": {
+      "name": "Mathematics",
+      "views": 3,
+      "rating": 3,
+      "session_total_time": 22066,
+      "start_time": 1761901564607
+    },
+    "Science & Technology": {
+      "name": "Science & Technology",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 182765,
+      "start_time": 1761901587449
+    },
+    "Environmental": {
+      "name": "Environmental",
+      "views": 3,
+      "rating": 3,
+      "session_total_time": 575948,
+      "start_time": 1761901862348
+    },
+    "Kiswahili": {
+      "name": "Kiswahili",
+      "views": 4,
+      "rating": 3,
+      "session_total_time": 315055,
+      "start_time": 1761901938583
+    },
+    "Hygiene & Nutrition": {
+      "name": "Hygiene & Nutrition",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 159144,
+      "start_time": 1761902202048
+    }
+  },
+  "end_time": 1761902367188
+}

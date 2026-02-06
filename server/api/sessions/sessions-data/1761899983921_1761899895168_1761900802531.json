@@ -1,0 +1,22 @@
+{
+  "school": 1761899895168,
+  "class_": 1761899983921,
+  "start_time": 1761900802531,
+  "entries": {
+    "Environmental": {
+      "name": "Environmental",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 70690,
+      "start_time": 1761900813918
+    },
+    "Mathematics": {
+      "name": "Mathematics",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 0,
+      "start_time": 1761900908907
+    }
+  },
+  "end_time": 1761900908907
+}

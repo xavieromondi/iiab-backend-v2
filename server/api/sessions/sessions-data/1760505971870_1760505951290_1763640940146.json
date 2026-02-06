@@ -1,0 +1,43 @@
+{
+  "school": 1760505951290,
+  "class_": 1760505971870,
+  "start_time": 1763640940146,
+  "entries": {
+    "English": {
+      "name": "English",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 0,
+      "start_time": 1763641473298
+    },
+    "Mathematics": {
+      "name": "Mathematics",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 0,
+      "start_time": 1763642384060
+    },
+    "test": {
+      "name": "test",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 0,
+      "start_time": 1763642583229
+    },
+    "Kiswahili": {
+      "name": "Kiswahili",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 0,
+      "start_time": 1763642664873
+    },
+    "Christian Religious Education": {
+      "name": "Christian Religious Education",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 0,
+      "start_time": 1763642670698
+    }
+  },
+  "end_time": 1763642670698
+}

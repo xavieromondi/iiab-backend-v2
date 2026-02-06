@@ -1,0 +1,29 @@
+{
+  "school": 1761899662694,
+  "class_": 1761899742623,
+  "start_time": 1762412868490,
+  "entries": {
+    "Agriculture & Nutrition": {
+      "name": "Agriculture & Nutrition",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 86631,
+      "start_time": 1762412877175
+    },
+    "English": {
+      "name": "English",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 347157,
+      "start_time": 1762412969199
+    },
+    "Social Studies": {
+      "name": "Social Studies",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 0,
+      "start_time": 1762413322363
+    }
+  },
+  "end_time": 1762413979888
+}

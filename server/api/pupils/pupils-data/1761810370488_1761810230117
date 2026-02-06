@@ -1,0 +1,14 @@
+{
+  "id": 1761810370488,
+  "metrics": {},
+  "school": 1761810230117,
+  "name": "kevin",
+  "class": 1760378022916,
+  "age": "5",
+  "subjects": [
+    1760420735559
+  ],
+  "accessibility": false,
+  "gender": "female",
+  "modified": 1761810370488
+}

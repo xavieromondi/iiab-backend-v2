@@ -1,0 +1,29 @@
+{
+  "school": 1761900324135,
+  "class_": 1761900341415,
+  "start_time": 1761901843975,
+  "entries": {
+    "Hygiene & Nutrition": {
+      "name": "Hygiene & Nutrition",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 72074,
+      "start_time": 1761901918712
+    },
+    "English": {
+      "name": "English",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 282497,
+      "start_time": 1761902034073
+    },
+    "Environmental": {
+      "name": "Environmental",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 0,
+      "start_time": 1761902340520
+    }
+  },
+  "end_time": 1761902340520
+}

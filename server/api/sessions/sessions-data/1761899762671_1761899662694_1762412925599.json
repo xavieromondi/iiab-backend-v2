@@ -1,0 +1,29 @@
+{
+  "school": 1761899662694,
+  "class_": 1761899762671,
+  "start_time": 1762412925599,
+  "entries": {
+    "Kiswahili": {
+      "name": "Kiswahili",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 149580,
+      "start_time": 1762412943667
+    },
+    "Environmental": {
+      "name": "Environmental",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 182054,
+      "start_time": 1762413096508
+    },
+    "Hygiene & Nutrition": {
+      "name": "Hygiene & Nutrition",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 0,
+      "start_time": 1762413284161
+    }
+  },
+  "end_time": 1762413984071
+}

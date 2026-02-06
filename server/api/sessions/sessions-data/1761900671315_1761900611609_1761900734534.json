@@ -1,0 +1,30 @@
+{
+  "school": 1761900611609,
+  "class_": 1761900671315,
+  "start_time": 1761900734534,
+  "entries": {
+    "Mathematics": {
+      "name": "Mathematics",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 49126,
+      "start_time": 1761900770477
+    },
+    "Agriculture & Nutrition": {
+      "name": "Agriculture & Nutrition",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 0,
+      "start_time": 1761900829709
+    },
+    "test": {
+      "name": "test",
+      "views": 1,
+      "rating": 3,
+      "progress": 10,
+      "session_total_time": 0,
+      "start_time": 1761900938500
+    }
+  },
+  "end_time": 1761900985498
+}

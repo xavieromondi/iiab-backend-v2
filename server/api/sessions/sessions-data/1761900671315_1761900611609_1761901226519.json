@@ -1,0 +1,22 @@
+{
+  "school": 1761900611609,
+  "class_": 1761900671315,
+  "start_time": 1761901226519,
+  "entries": {
+    "KPSEA Pastpapers": {
+      "name": "KPSEA Pastpapers",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 14528,
+      "start_time": 1761901251381
+    },
+    "Kiswahili": {
+      "name": "Kiswahili",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 0,
+      "start_time": 1761901300285
+    }
+  },
+  "end_time": 1761901300285
+}

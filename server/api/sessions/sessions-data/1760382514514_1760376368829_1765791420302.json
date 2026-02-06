@@ -1,0 +1,29 @@
+{
+  "school": 1760376368829,
+  "class_": 1760382514514,
+  "start_time": 1765791420302,
+  "entries": {
+    "Kiswahili": {
+      "name": "Kiswahili",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 18786,
+      "start_time": 1765791454918
+    },
+    "English": {
+      "name": "English",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 65722,
+      "start_time": 1765791539378
+    },
+    "Integrated Science": {
+      "name": "Integrated Science",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 6736,
+      "start_time": 1765791609449
+    }
+  },
+  "end_time": 1765791616185
+}

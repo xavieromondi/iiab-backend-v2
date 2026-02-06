@@ -1,0 +1,29 @@
+{
+  "school": 1761899895168,
+  "class_": 1761899928429,
+  "start_time": 1762414086931,
+  "entries": {
+    "Kiswahili": {
+      "name": "Kiswahili",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 867455,
+      "start_time": 1762414096963
+    },
+    "Mathematics": {
+      "name": "Mathematics",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 12291,
+      "start_time": 1762414971693
+    },
+    "English": {
+      "name": "English",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 1195572,
+      "start_time": 1762414990331
+    }
+  },
+  "end_time": 1762416187217
+}

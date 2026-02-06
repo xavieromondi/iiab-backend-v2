@@ -1,0 +1,29 @@
+{
+  "school": 1761899895168,
+  "class_": 1761899965847,
+  "start_time": 1761901959700,
+  "entries": {
+    "English": {
+      "name": "English",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 34822,
+      "start_time": 1761901979976
+    },
+    "Kiswahili": {
+      "name": "Kiswahili",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 30907,
+      "start_time": 1761902020953
+    },
+    "Christian Religious Education": {
+      "name": "Christian Religious Education",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 0,
+      "start_time": 1761902061238
+    }
+  },
+  "end_time": 1761902061238
+}

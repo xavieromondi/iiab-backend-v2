@@ -1,0 +1,23 @@
+{
+  "school": 1760376368829,
+  "class_": 1760382522515,
+  "start_time": 1761494192152,
+  "entries": {
+    "Mathematics": {
+      "name": "Mathematics",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 19455,
+      "start_time": 1761494211272
+    },
+    "Chemistry Q&A": {
+      "name": "Chemistry Q&A",
+      "views": 1,
+      "rating": 3,
+      "progress": 10,
+      "session_total_time": 14610,
+      "start_time": 1761494239902
+    }
+  },
+  "end_time": 1761494255581
+}

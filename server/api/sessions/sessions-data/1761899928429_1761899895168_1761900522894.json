@@ -1,0 +1,23 @@
+{
+  "school": 1761899895168,
+  "class_": 1761899928429,
+  "start_time": 1761900522894,
+  "entries": {
+    "Mathematics": {
+      "name": "Mathematics",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 0,
+      "start_time": 1761900539992
+    },
+    "test": {
+      "name": "test",
+      "views": 1,
+      "rating": 3,
+      "progress": 10,
+      "session_total_time": 0,
+      "start_time": 1761900546960
+    }
+  },
+  "end_time": 1761900546960
+}

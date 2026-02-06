@@ -1,0 +1,29 @@
+{
+  "school": 1761810230117,
+  "class_": 1761810326082,
+  "start_time": 1761810863671,
+  "entries": {
+    "Home Science": {
+      "name": "Home Science",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 8081,
+      "start_time": 1761810880642
+    },
+    "Integrated Science": {
+      "name": "Integrated Science",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 6794,
+      "start_time": 1761810893305
+    },
+    "Agriculture": {
+      "name": "Agriculture",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 0,
+      "start_time": 1761810914310
+    }
+  },
+  "end_time": 1761810922580
+}

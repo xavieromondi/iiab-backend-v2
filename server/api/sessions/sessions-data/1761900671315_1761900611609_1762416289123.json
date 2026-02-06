@@ -1,0 +1,43 @@
+{
+  "school": 1761900611609,
+  "class_": 1761900671315,
+  "start_time": 1762416289123,
+  "entries": {
+    "Arts & Craft": {
+      "name": "Arts & Craft",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 542827,
+      "start_time": 1762416300370
+    },
+    "Agriculture": {
+      "name": "Agriculture",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 261014,
+      "start_time": 1762416850402
+    },
+    "Mathematics": {
+      "name": "Mathematics",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 681434,
+      "start_time": 1762417116187
+    },
+    "Home Science": {
+      "name": "Home Science",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 357068,
+      "start_time": 1762417801623
+    },
+    "Kiswahili": {
+      "name": "Kiswahili",
+      "views": 4,
+      "rating": 3,
+      "session_total_time": 287743,
+      "start_time": 1762418165555
+    }
+  },
+  "end_time": 1762418418377
+}

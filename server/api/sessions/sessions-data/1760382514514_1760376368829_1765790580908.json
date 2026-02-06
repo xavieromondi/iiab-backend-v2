@@ -1,0 +1,29 @@
+{
+  "school": 1760376368829,
+  "class_": 1760382514514,
+  "start_time": 1765790580908,
+  "entries": {
+    "Mathematics": {
+      "name": "Mathematics",
+      "views": 6,
+      "rating": 3,
+      "session_total_time": 1029499,
+      "start_time": 1765790650951
+    },
+    "English": {
+      "name": "English",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 1447,
+      "start_time": 1765790797799
+    },
+    "Christian Religious Education": {
+      "name": "Christian Religious Education",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 2621,
+      "start_time": 1765790803451
+    }
+  },
+  "end_time": 1765790958437
+}

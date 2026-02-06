@@ -1,0 +1,22 @@
+{
+  "school": 1761810230117,
+  "class_": 1761810326082,
+  "start_time": 1761811103308,
+  "entries": {
+    "Agriculture": {
+      "name": "Agriculture",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 47444,
+      "start_time": 1761811114656
+    },
+    "Kiswahili": {
+      "name": "Kiswahili",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 21521,
+      "start_time": 1761811172601
+    }
+  },
+  "end_time": 1761811195953
+}

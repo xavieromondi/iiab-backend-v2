@@ -1,0 +1,64 @@
+{
+  "school": 1761900324135,
+  "class_": 1761900651380,
+  "start_time": 1761900683691,
+  "entries": {
+    "Mathematics": {
+      "name": "Mathematics",
+      "views": 10,
+      "rating": 3,
+      "session_total_time": 10749287,
+      "start_time": 1761900826488
+    },
+    "Kiswahili": {
+      "name": "Kiswahili",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 184110,
+      "start_time": 1761900940278
+    },
+    "English": {
+      "name": "English",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 310586,
+      "start_time": 1761901132896
+    },
+    "Social Studies": {
+      "name": "Social Studies",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 152904,
+      "start_time": 1761901450283
+    },
+    "Christian Religious Education": {
+      "name": "Christian Religious Education",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 80266,
+      "start_time": 1761901755163
+    },
+    "Environmental": {
+      "name": "Environmental",
+      "views": 4,
+      "rating": 3,
+      "session_total_time": 440789,
+      "start_time": 1761901847221
+    },
+    "KJSEA Pastpapers": {
+      "name": "KJSEA Pastpapers",
+      "views": 2,
+      "rating": 3,
+      "session_total_time": 30374,
+      "start_time": 1761902396751
+    },
+    "Agriculture": {
+      "name": "Agriculture",
+      "views": 1,
+      "rating": 3,
+      "session_total_time": 0,
+      "start_time": 1761902477166
+    }
+  },
+  "end_time": 1761902477166
+}
