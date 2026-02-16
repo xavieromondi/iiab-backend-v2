@@ -30,7 +30,7 @@ export default defineEventHandler(async (event) => {
 	else if (event.method === 'POST') {
 		//get class id & verify.
 		const body = await readBody(event);
-		if (!body.name) return {
+		if (!body.name || !body.group) return {
 			error: "missing fields"
 		};
 

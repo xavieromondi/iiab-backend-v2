@@ -38,6 +38,7 @@ export default defineEventHandler(async (event) => {
 		const timestamp = new Date().getTime();
 		body.modified   = timestamp;
 		body.id         = timestamp;
+		if (!body.pupil_id || String(body.pupil_id).trim() === '') body.pupil_id = `P${timestamp}`;
 
 
 		//build file name.
@@ -77,6 +78,12 @@ export default defineEventHandler(async (event) => {
 
 		//update.
 		body.modified = new Date().getTime();
+
+		//preserve or generate pupil_id if missing.
+		if (!body.pupil_id || String(body.pupil_id).trim() === '') {
+			const existing = JSON.parse(readFileSync(join(dir, pupil_file), 'utf8'));
+			body.pupil_id = existing.pupil_id || `P${body.id}`;
+		}
 
 		//build file name & path.
 		let filename   = body.id + (body.school ? `_${body.school}` : '_##.json');
